@@ -32,7 +32,7 @@ const cardTemplates = {
         { message: "May your year be filled with epic battles and victories like in Attack on Titan! ⚔️", icon: "⚔️", title: "Victory Awaits!", style: "gaming", layout: "top", bgPattern: "dots", iconSize: "normal", titleStyle: "normal" },
     ],
     games: [
-        { message: "Level up your life this year! May every challenge make you stronger! 🎮", icon: "🎯", title: "Level Up 2025!", style: "gaming", layout: "center", bgPattern: "dots", iconSize: "large", titleStyle: "cute" },
+        { message: "Level up your life this year! May every challenge make you stronger! 🎮", icon: "🎯", title: "Level Up 2026!", style: "gaming", layout: "center", bgPattern: "dots", iconSize: "large", titleStyle: "cute" },
         { message: "Like a true gamer, may you achieve all your quests and unlock new achievements! 🏆", icon: "🎖️", title: "Achievement Unlocked!", style: "golden", layout: "spread", bgPattern: "confetti", iconSize: "normal", titleStyle: "normal" },
         { message: "May your year be legendary like The Witcher's adventures! Epic moments await! ⚔️", icon: "🗡️", title: "Legendary Year!", style: "bold", layout: "top", bgPattern: "stars", iconSize: "large", titleStyle: "normal" },
         { message: "Like in Assassin's Creed, may you explore new horizons and discover greatness! 🏔️", icon: "🗺️", title: "Explore & Conquer!", style: "gaming", layout: "center", bgPattern: "waves", iconSize: "normal", titleStyle: "cute" },
@@ -46,7 +46,7 @@ const cardTemplates = {
         { message: "Like in Star Wars, may the force be with you throughout this amazing year! ⭐", icon: "🌌", title: "May the Force...", style: "bold", layout: "spread", bgPattern: "stars", iconSize: "normal", titleStyle: "elegant" },
         { message: "May your dreams come true like in The Matrix! Choose your own adventure! 🔴", icon: "💊", title: "Choose Wisely!", style: "gaming", layout: "top", bgPattern: "dots", iconSize: "large", titleStyle: "normal" },
         { message: "Like in Inception, may you achieve your deepest goals and make them reality! 🌀", icon: "🎯", title: "Dream Big!", style: "elegant", layout: "center", bgPattern: "waves", iconSize: "normal", titleStyle: "cute" },
-        { message: "May your year be as thrilling as a James Bond mission! Adventure calls! 🎬", icon: "🎭", title: "Mission 2025!", style: "golden", layout: "spread", bgPattern: "confetti", iconSize: "large", titleStyle: "normal" },
+        { message: "May your year be as thrilling as a James Bond mission! Adventure calls! 🎬", icon: "🎭", title: "Mission 2026!", style: "golden", layout: "spread", bgPattern: "confetti", iconSize: "large", titleStyle: "normal" },
         { message: "Like in Harry Potter, may magic fill your year with wonder and joy! ✨", icon: "🪄", title: "Magical Year!", style: "cute", layout: "center", bgPattern: "stars", iconSize: "normal", titleStyle: "cute" },
     ],
     bollywood: [
