@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D New Year Wish Card Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span class="theme-icon">🌙</span>
+        </button>
+
+        <!-- Name Input Section -->
+        <div class="name-section" id="nameSection">
+            <div class="name-card">
+                <h1 class="title">🎉 New Year Wish Card Generator 🎉</h1>
+                <p class="subtitle">Enter your name to create a personalized 3D wish card</p>
+                <div class="input-group">
+                    <input type="text" id="userName" placeholder="Enter your name..." maxlength="30">
+                    <button class="generate-btn" id="generateBtn">Generate Card</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card Display Section -->
+        <div class="card-section hidden" id="cardSection">
+            <div class="card-container" id="cardContainer">
+                <div class="card-3d" id="wishCard">
+                    <div class="card-front" id="cardFront">
+                        <div class="card-content" id="cardContent">
+                            <div class="card-background-image" id="cardBgImage"></div>
+                            <div class="card-decorations">
+                                <div class="decoration decoration-1">✨</div>
+                                <div class="decoration decoration-2">🎉</div>
+                                <div class="decoration decoration-3">🌟</div>
+                                <div class="decoration decoration-4">💫</div>
+                                <div class="decoration decoration-5">🎊</div>
+                                <div class="decoration decoration-6">🎈</div>
+                            </div>
+                            <div class="card-header">
+                                <h2 class="card-title" id="cardTitle">Happy New Year!</h2>
+                                <div class="card-icon" id="cardIcon">🎊</div>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-message" id="cardMessage">Wishing you a wonderful year ahead!</p>
+                                <p class="card-name" id="cardName">- Your Name</p>
+                            </div>
+                            <div class="card-footer">
+                                <div class="card-year">2025</div>
+                            </div>
+                            <div class="confetti-container">
+                                <div class="confetti confetti-1"></div>
+                                <div class="confetti confetti-2"></div>
+                                <div class="confetti confetti-3"></div>
+                                <div class="confetti confetti-4"></div>
+                                <div class="confetti confetti-5"></div>
+                                <div class="confetti confetti-6"></div>
+                                <div class="confetti confetti-7"></div>
+                                <div class="confetti confetti-8"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button class="control-btn" id="regenerateBtn">🔄 Generate New Card</button>
+                <button class="control-btn" id="shareBtn">📤 Share Card</button>
+            </div>
+
+            <!-- Share Options Modal -->
+            <div class="share-modal hidden" id="shareModal">
+                <div class="modal-content">
+                    <button class="close-modal" id="closeModal">&times;</button>
+                    <h3>Share Your Wish Card</h3>
+                    <div class="share-options">
+                        <button class="share-option" data-platform="whatsapp">
+                            <span class="share-icon">💬</span>
+                            <span>WhatsApp</span>
+                        </button>
+                        <button class="share-option" data-platform="whatsapp-status">
+                            <span class="share-icon">📱</span>
+                            <span>WhatsApp Status</span>
+                        </button>
+                        <button class="share-option" data-platform="facebook">
+                            <span class="share-icon">👥</span>
+                            <span>Facebook</span>
+                        </button>
+                        <button class="share-option" data-platform="facebook-story">
+                            <span class="share-icon">📸</span>
+                            <span>Facebook Story</span>
+                        </button>
+                        <button class="share-option" data-platform="instagram">
+                            <span class="share-icon">📷</span>
+                            <span>Instagram</span>
+                        </button>
+                        <button class="share-option" data-platform="instagram-story">
+                            <span class="share-icon">✨</span>
+                            <span>Instagram Story</span>
+                        </button>
+                        <button class="share-option" data-platform="pinterest">
+                            <span class="share-icon">📌</span>
+                            <span>Pinterest</span>
+                        </button>
+                        <button class="share-option" data-platform="email">
+                            <span class="share-icon">✉️</span>
+                            <span>Email</span>
+                        </button>
+                        <button class="share-option" data-platform="download">
+                            <span class="share-icon">💾</span>
+                            <span>Download</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
